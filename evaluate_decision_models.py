@@ -1330,7 +1330,6 @@ def main(argv: list[str] | None = None) -> int:
         "selected_rows": {
             dataset: len(items_by_dataset[dataset]) for dataset in args.datasets
         },
-        "credential_source": "SI_LAB_API_KEY environment variable",
     }
     write_json(output_dir / "data_quality.json", data_quality)
     write_json(config_path, run_config)
@@ -1349,7 +1348,6 @@ def main(argv: list[str] | None = None) -> int:
         )
     )
     run_config["updated_at"] = utc_now()
-    run_config["visible_models"] = visible_models
     run_config["resumed_successes"] = resumed
     run_config["final_errors"] = errors
     write_json(config_path, run_config)

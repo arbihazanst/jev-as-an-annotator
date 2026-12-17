@@ -21,7 +21,6 @@
     "seed": 42
   },
   "created_at": "2026-10-10T04:43:34.802732+00:00",
-  "credential_source": "OPENROUTER_API_KEY environment variable or .env",
   "dataset_sha256": {
     "emotion_id": "570964a669912e15998b39c1c952626ce37626635c4c259bd1455d2ee688948d",
     "emotion_tr": "4e1633a7974e5412121d7cd7c891d3cb715f5730d2463cd4e1a9d68a17dd917d",
