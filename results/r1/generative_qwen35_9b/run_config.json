@@ -1,0 +1,89 @@
+{
+  "comparable_config": {
+    "base_url": "http://127.0.0.1:11434",
+    "dataset_sha256": {
+      "emotion_id": "39d4f6ef02b0f16f6c542e7f6ee10e0221708dac9a3c195d5883dc42400ba93b",
+      "emotion_tr": "f26ab6039735d99008a173b999a07fc42a42950a4a2d2c7cb6ecdbfb63071a6e",
+      "sentiment_hau": "065f65a148655d0aea40ae67de5165603ade6b60b94d80685bf0b541f23b461c",
+      "sentiment_id": "0df8dcc44912665093409f0ca6b3cf20d52b883aedbd38e909882dbc6ff8ffa1",
+      "sentiment_tr": "16092aceef60bbfeae4d9f69a73eb7a55994b3175a3d24e3ec1112a92dca827f"
+    },
+    "datasets": [
+      "sentiment_id",
+      "emotion_id",
+      "sentiment_tr",
+      "emotion_tr",
+      "sentiment_hau"
+    ],
+    "deduplicate_text": false,
+    "models": [
+      "qwen3.5:9b"
+    ],
+    "ollama_base_url": null,
+    "samples_per_class": 250,
+    "script_version": "1.2.0",
+    "seed": 42,
+    "transport": "chat"
+  },
+  "created_at": "2026-12-17T15:51:04.982870+00:00",
+  "credential_source": "SI_LAB_API_KEY environment variable",
+  "final_errors": 0,
+  "resumed_successes": 0,
+  "run_id": "534d40fe0c5a7973",
+  "runtime": {
+    "bootstrap_samples": 500,
+    "calibration_bins": 10,
+    "concurrency": 2,
+    "retries": 3,
+    "retry_base_seconds": 1.0,
+    "timeout": 600.0
+  },
+  "selected_rows": {
+    "emotion_id": 1250,
+    "emotion_tr": 2000,
+    "sentiment_hau": 750,
+    "sentiment_id": 750,
+    "sentiment_tr": 750
+  },
+  "updated_at": "2026-12-17T16:09:41.219127+00:00",
+  "visible_models": [
+    "gpt-oss:20b-131072",
+    "tev1:4b",
+    "clef-flash:9b",
+    "clef:27b",
+    "tev1:0.8b",
+    "pplx-decider:latest",
+    "nimble-v3:9b",
+    "qwen3.5:4b",
+    "qwen3.5:2b",
+    "falcon3:7b",
+    "gpt-oss:20b",
+    "qwen3.5:27b",
+    "granite4.2:8b",
+    "nimble:9b",
+    "qwen3.5:9b",
+    "granite4.2:3b",
+    "gemma4:12b",
+    "qwen3.8:latest",
+    "nemotron-3.5-lightning:30b",
+    "muse-glimmer:latest",
+    "qwen3-embedding:8b",
+    "gpt-oss:120b",
+    "qwen3.6:35b",
+    "granite4.1:30b",
+    "gemma4:e2b",
+    "gemma4:31b",
+    "granite4.1:8b",
+    "granite4.1:3b",
+    "qwen3.5:0.8b",
+    "gemma4:e4b",
+    "translategemma:4b",
+    "nemotron-3-nano:latest",
+    "hf.co/mmnga/llm-jp-3-7.2b-instruct3-gguf:latest",
+    "hf.co/mmnga/sarashina2.2-3b-instruct-v0.1-gguf:latest",
+    "hf.co/mmnga/tokyotech-llm-Llama-3.1-Swallow-8B-Instruct-v0.3-gguf:latest",
+    "ed-neo4j/t2c-gemma3-4b-it-q8_0-35k:latest",
+    "llama3.2:1b",
+    "llama3.2:3b"
+  ]
+}
