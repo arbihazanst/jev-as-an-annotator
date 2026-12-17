@@ -65,19 +65,19 @@ PATTERNS = [
     (
         "SSH IdentityFile",
         re.compile(
-            rb'(?i)\bIdentityFile\b'
+            rb'(?im)^\s*IdentityFile\s+\S+'
         ),
     ),
     (
         "SSH ProxyJump",
         re.compile(
-            rb'(?i)\bProxyJump\b'
+            rb'(?im)^\s*ProxyJump\s+\S+'
         ),
     ),
     (
         "SSH ProxyCommand",
         re.compile(
-            rb'(?i)\bProxyCommand\b'
+            rb'(?im)^\s*ProxyCommand\s+\S+'
         ),
     ),
     (
