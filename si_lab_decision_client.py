@@ -461,6 +461,7 @@ class SiLabOllamaDecisionClient:
             "temperature": 0,
             "max_tokens": 8,
             "stream": False,
+            "reasoning_effort": "none",
             "chat_template_kwargs": {"enable_thinking": False},
         }
         return payload, label_to_key
