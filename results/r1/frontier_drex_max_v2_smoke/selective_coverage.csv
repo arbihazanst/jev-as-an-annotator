@@ -1,0 +1,5 @@
+model,dataset,target_coverage,n,accuracy,minimum_confidence
+nace-ai/drex-max-v2,sentiment_tr,1.0,6,0.6666666666666666,0.5237381477793237
+nace-ai/drex-max-v2,sentiment_tr,0.9,6,0.6666666666666666,0.5237381477793237
+nace-ai/drex-max-v2,sentiment_tr,0.75,5,0.6,0.6578038236826088
+nace-ai/drex-max-v2,sentiment_tr,0.5,3,1.0,0.9472015200137611

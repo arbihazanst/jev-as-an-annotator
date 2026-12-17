@@ -1,0 +1,3 @@
+model,dataset,variant,n_paired,original_accuracy,perturbed_accuracy,delta_accuracy,original_macro_f1,perturbed_macro_f1,delta_macro_f1,prediction_flip_count,prediction_flip_rate,mean_js_divergence,median_js_divergence,n_probability_pairs,sensitivity_threshold
+typesafe/jev-1.13,emotion_tr,criteria_paraphrase,2000,0.7575,0.753,-0.0044999999999999485,0.7571853990519767,0.7529785841205485,-0.00420681493142816,68,0.034,0.007035925232668058,0.0007450208248480225,2000,False
+typesafe/jev-1.13,sentiment_tr,criteria_paraphrase,750,0.652,0.64,-0.01200000000000001,0.5883006676842139,0.5710653513364722,-0.01723531634774167,17,0.02266666666666667,0.0023507618811985155,0.0,750,False

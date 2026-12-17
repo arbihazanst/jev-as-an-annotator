@@ -1,0 +1,11 @@
+model,dataset,bin,lower,upper,count,mean_confidence,accuracy,absolute_gap
+tev1:4b,sentiment_tr,1,0.0,0.1,0,,,
+tev1:4b,sentiment_tr,2,0.1,0.2,0,,,
+tev1:4b,sentiment_tr,3,0.2,0.3,0,,,
+tev1:4b,sentiment_tr,4,0.3,0.4,0,,,
+tev1:4b,sentiment_tr,5,0.4,0.5,1,0.4552217667275588,0.0,0.4552217667275588
+tev1:4b,sentiment_tr,6,0.5,0.6,0,,,
+tev1:4b,sentiment_tr,7,0.6,0.7,0,,,
+tev1:4b,sentiment_tr,8,0.7,0.8,1,0.7572822458896161,0.0,0.7572822458896161
+tev1:4b,sentiment_tr,9,0.8,0.9,1,0.830728869581958,0.0,0.830728869581958
+tev1:4b,sentiment_tr,10,0.9,1.0,3,0.972316025736256,1.0,0.027683974263744027

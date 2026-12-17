@@ -1,0 +1,148 @@
+{
+  "emotion_id": {
+    "class_counts": {
+      "anger": 1102,
+      "fear": 649,
+      "happy": 1017,
+      "love": 637,
+      "sadness": 998
+    },
+    "columns": [
+      "id",
+      "tweet",
+      "label"
+    ],
+    "conflicting_duplicate_text_groups": 1,
+    "dataset": "emotion_id",
+    "deduplicate_text": false,
+    "deduplication_removed_rows": 0,
+    "duplicate_id_rows": 0,
+    "duplicate_text_rows": 22,
+    "missing_ids": 0,
+    "missing_labels": 0,
+    "missing_texts": 0,
+    "path": "/home/arbi/jev-as-an-annotator/data/emotionals_data.csv",
+    "rows": 4403,
+    "samples_per_class": 250,
+    "selected_rows": 1250,
+    "sha256": "39d4f6ef02b0f16f6c542e7f6ee10e0221708dac9a3c195d5883dc42400ba93b",
+    "unexpected_labels": []
+  },
+  "emotion_tr": {
+    "class_counts": {
+      "iğrenme": 551,
+      "korku": 551,
+      "minnet": 550,
+      "mutluluk": 550,
+      "pişmanlık": 550,
+      "öfke": 551,
+      "üzüntü": 550,
+      "şaşkınlık": 550
+    },
+    "columns": [
+      "id",
+      "text",
+      "label"
+    ],
+    "conflicting_duplicate_text_groups": 0,
+    "dataset": "emotion_tr",
+    "deduplicate_text": false,
+    "deduplication_removed_rows": 0,
+    "duplicate_id_rows": 0,
+    "duplicate_text_rows": 0,
+    "missing_ids": 0,
+    "missing_labels": 0,
+    "missing_texts": 0,
+    "path": "/home/arbi/jev-as-an-annotator/data/turkiye_emotionals_data.csv",
+    "rows": 4403,
+    "samples_per_class": 250,
+    "selected_rows": 2000,
+    "sha256": "f26ab6039735d99008a173b999a07fc42a42950a4a2d2c7cb6ecdbfb63071a6e",
+    "unexpected_labels": []
+  },
+  "sentiment_hau": {
+    "class_counts": {
+      "negative": 4571,
+      "neutral": 4905,
+      "positive": 3284
+    },
+    "columns": [
+      "id",
+      "text",
+      "sentiment",
+      "source_split",
+      "source_file",
+      "source_record",
+      "all_source_splits"
+    ],
+    "conflicting_duplicate_text_groups": 0,
+    "dataset": "sentiment_hau",
+    "deduplicate_text": false,
+    "deduplication_removed_rows": 0,
+    "duplicate_id_rows": 0,
+    "duplicate_text_rows": 0,
+    "missing_ids": 0,
+    "missing_labels": 0,
+    "missing_texts": 0,
+    "path": "/home/arbi/jev-as-an-annotator/data/hausa_sentiments_data.csv",
+    "rows": 12760,
+    "samples_per_class": 250,
+    "selected_rows": 750,
+    "sha256": "065f65a148655d0aea40ae67de5165603ade6b60b94d80685bf0b541f23b461c",
+    "unexpected_labels": []
+  },
+  "sentiment_id": {
+    "class_counts": {
+      "negative": 4034,
+      "neutral": 1367,
+      "positive": 7359
+    },
+    "columns": [
+      "id",
+      "text",
+      "sentiment"
+    ],
+    "conflicting_duplicate_text_groups": 0,
+    "dataset": "sentiment_id",
+    "deduplicate_text": false,
+    "deduplication_removed_rows": 0,
+    "duplicate_id_rows": 0,
+    "duplicate_text_rows": 151,
+    "missing_ids": 0,
+    "missing_labels": 0,
+    "missing_texts": 0,
+    "path": "/home/arbi/jev-as-an-annotator/data/sentiments_data.csv",
+    "rows": 12760,
+    "samples_per_class": 250,
+    "selected_rows": 750,
+    "sha256": "0df8dcc44912665093409f0ca6b3cf20d52b883aedbd38e909882dbc6ff8ffa1",
+    "unexpected_labels": []
+  },
+  "sentiment_tr": {
+    "class_counts": {
+      "negative": 2935,
+      "neutral": 2191,
+      "positive": 7634
+    },
+    "columns": [
+      "id",
+      "text",
+      "sentiment"
+    ],
+    "conflicting_duplicate_text_groups": 0,
+    "dataset": "sentiment_tr",
+    "deduplicate_text": false,
+    "deduplication_removed_rows": 0,
+    "duplicate_id_rows": 0,
+    "duplicate_text_rows": 0,
+    "missing_ids": 0,
+    "missing_labels": 0,
+    "missing_texts": 0,
+    "path": "/home/arbi/jev-as-an-annotator/data/turkiye_sentiments_data.csv",
+    "rows": 12760,
+    "samples_per_class": 250,
+    "selected_rows": 750,
+    "sha256": "16092aceef60bbfeae4d9f69a73eb7a55994b3175a3d24e3ec1112a92dca827f",
+    "unexpected_labels": []
+  }
+}

@@ -1,4 +1,0 @@
-model,dataset,label,precision,recall,f1,support
-qwen3.5:9b,sentiment_tr,positive,0.5,0.5,0.5,2
-qwen3.5:9b,sentiment_tr,negative,0.6666666666666666,1.0,0.8,2
-qwen3.5:9b,sentiment_tr,neutral,0.0,0.0,0.0,2

@@ -1,0 +1,9 @@
+model,dataset,target_coverage,n,accuracy,minimum_confidence
+typesafe/jev-1.13,sentiment_tr,1.0,750,0.64,0.37
+typesafe/jev-1.13,sentiment_tr,0.9,675,0.677037037037037,0.63
+typesafe/jev-1.13,sentiment_tr,0.75,563,0.7353463587921847,0.87
+typesafe/jev-1.13,sentiment_tr,0.5,375,0.8346666666666667,0.99
+typesafe/jev-1.13,emotion_tr,1.0,2000,0.753,0.24
+typesafe/jev-1.13,emotion_tr,0.9,1800,0.8027777777777778,0.56
+typesafe/jev-1.13,emotion_tr,0.75,1500,0.8626666666666667,0.77
+typesafe/jev-1.13,emotion_tr,0.5,1000,0.92,0.97

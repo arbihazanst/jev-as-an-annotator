@@ -1,0 +1,10 @@
+{
+  "bootstrap_samples": 10000,
+  "permutation_samples": 10000,
+  "chunk_size": 250,
+  "seed": 42,
+  "comparison": "leader-vs-all within dataset",
+  "holm_scope": "within dataset",
+  "ci": "paired stratified percentile bootstrap 95%",
+  "permutation": "paired item-wise prediction swap, two-sided"
+}

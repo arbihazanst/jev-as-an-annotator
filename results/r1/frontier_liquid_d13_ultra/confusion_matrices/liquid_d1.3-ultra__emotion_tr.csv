@@ -1,0 +1,9 @@
+,pred_iğrenme,pred_korku,pred_minnet,pred_pişmanlık,pred_mutluluk,pred_öfke,pred_şaşkınlık,pred_üzüntü
+gold_iğrenme,226,4,0,1,0,14,1,4
+gold_korku,2,230,1,1,0,1,7,8
+gold_minnet,0,0,201,0,45,1,2,1
+gold_pişmanlık,1,3,1,223,0,4,2,16
+gold_mutluluk,6,4,8,3,203,6,17,3
+gold_öfke,43,6,1,3,6,156,18,17
+gold_şaşkınlık,14,15,4,1,13,11,182,10
+gold_üzüntü,17,17,1,16,4,22,14,159

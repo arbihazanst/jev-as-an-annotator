@@ -1,0 +1,6 @@
+dataset,id,model,reason,source
+emotion_id,264,microsoft/microsoft-decision-1,text_sha_mismatch,results/microsoft_full_id_tr_hau/predictions.jsonl
+emotion_id,264,perplexity/pplx-decider-v1.1-27b,text_sha_mismatch,results/perplexity_full_id_tr_hau/predictions.jsonl
+emotion_tr,14899,openai/gpt-6-luna-decisions,missing_successful_prediction,
+emotion_tr,32563,openai/gpt-6-luna-decisions,missing_successful_prediction,
+sentiment_id,3535,openai/gpt-6-luna-decisions,missing_successful_prediction,

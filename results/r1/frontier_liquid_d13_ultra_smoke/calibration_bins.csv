@@ -1,0 +1,11 @@
+model,dataset,bin,lower,upper,count,mean_confidence,accuracy,absolute_gap
+liquid/d1.3-ultra,sentiment_tr,1,0.0,0.1,0,,,
+liquid/d1.3-ultra,sentiment_tr,2,0.1,0.2,0,,,
+liquid/d1.3-ultra,sentiment_tr,3,0.2,0.3,0,,,
+liquid/d1.3-ultra,sentiment_tr,4,0.3,0.4,0,,,
+liquid/d1.3-ultra,sentiment_tr,5,0.4,0.5,0,,,
+liquid/d1.3-ultra,sentiment_tr,6,0.5,0.6,0,,,
+liquid/d1.3-ultra,sentiment_tr,7,0.6,0.7,0,,,
+liquid/d1.3-ultra,sentiment_tr,8,0.7,0.8,2,0.7515088428754283,0.5,0.2515088428754283
+liquid/d1.3-ultra,sentiment_tr,9,0.8,0.9,1,0.8955107904765179,0.0,0.8955107904765179
+liquid/d1.3-ultra,sentiment_tr,10,0.9,1.0,3,0.9664558647940801,1.0,0.03354413520591992

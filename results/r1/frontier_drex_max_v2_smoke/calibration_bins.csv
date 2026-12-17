@@ -1,0 +1,11 @@
+model,dataset,bin,lower,upper,count,mean_confidence,accuracy,absolute_gap
+nace-ai/drex-max-v2,sentiment_tr,1,0.0,0.1,0,,,
+nace-ai/drex-max-v2,sentiment_tr,2,0.1,0.2,0,,,
+nace-ai/drex-max-v2,sentiment_tr,3,0.2,0.3,0,,,
+nace-ai/drex-max-v2,sentiment_tr,4,0.3,0.4,0,,,
+nace-ai/drex-max-v2,sentiment_tr,5,0.4,0.5,0,,,
+nace-ai/drex-max-v2,sentiment_tr,6,0.5,0.6,1,0.5237381477793237,1.0,0.4762618522206763
+nace-ai/drex-max-v2,sentiment_tr,7,0.6,0.7,1,0.6578038236826088,0.0,0.6578038236826088
+nace-ai/drex-max-v2,sentiment_tr,8,0.7,0.8,0,,,
+nace-ai/drex-max-v2,sentiment_tr,9,0.8,0.9,1,0.8661952904281942,0.0,0.8661952904281942
+nace-ai/drex-max-v2,sentiment_tr,10,0.9,1.0,3,0.9674358382900953,1.0,0.032564161709904726

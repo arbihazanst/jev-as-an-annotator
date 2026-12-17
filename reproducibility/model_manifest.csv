@@ -1,0 +1,13 @@
+model_id,role,execution
+typesafe/jev-1.13,original decision model,hosted/provider
+openai/gpt-6-luna-decisions,original decision model,OpenRouter Decisions
+perplexity/pplx-decider-v1.1-27b,original decision model,OpenRouter Decisions
+microsoft/microsoft-decision-1,original decision model,hosted/provider
+nimble:9b,original decision model,local System-One
+tev1:0.8b,original decision model,local System-One
+tev1:4b,original decision model,local System-One
+clef-flash:9b,original decision model,local System-One
+clef:27b,original decision model,local System-One
+qwen3.5:9b,generative LLM baseline,local Ollama chat
+nace-ai/drex-max-v2,contemporary decision validation,OpenRouter Decisions
+liquid/d1.3-ultra,contemporary decision validation,OpenRouter Decisions

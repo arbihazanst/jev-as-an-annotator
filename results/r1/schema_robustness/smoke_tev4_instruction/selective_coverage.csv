@@ -1,0 +1,5 @@
+model,dataset,target_coverage,n,accuracy,minimum_confidence
+tev1:4b,sentiment_tr,1.0,6,0.5,0.4552217667275588
+tev1:4b,sentiment_tr,0.9,6,0.5,0.4552217667275588
+tev1:4b,sentiment_tr,0.75,5,0.6,0.7572822458896161
+tev1:4b,sentiment_tr,0.5,3,1.0,0.9592570715777177

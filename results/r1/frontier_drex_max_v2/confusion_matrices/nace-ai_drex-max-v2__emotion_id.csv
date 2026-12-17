@@ -1,0 +1,6 @@
+,pred_anger,pred_fear,pred_happy,pred_love,pred_sadness
+gold_anger,218,3,16,1,12
+gold_fear,40,158,24,5,23
+gold_happy,7,0,201,38,4
+gold_love,1,0,13,233,3
+gold_sadness,71,6,32,16,125
