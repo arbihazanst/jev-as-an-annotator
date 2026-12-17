@@ -67,6 +67,33 @@ def main():
         })
 
     frame = pd.DataFrame(rows)
+
+    if frame.empty:
+        rev_models = sorted({
+            key[0] for key, r in rev.items()
+            if r.get("status") == "ok"
+        })
+        rev_datasets = sorted({
+            key[1] for key, r in rev.items()
+            if r.get("status") == "ok"
+        })
+        orig_models = sorted({
+            key[0] for key, r in orig.items()
+            if r.get("status") == "ok"
+        })
+        orig_datasets = sorted({
+            key[1] for key, r in orig.items()
+            if r.get("status") == "ok"
+        })
+
+        raise RuntimeError(
+            "No matched original/reversed prediction pairs were found.\n"
+            f"Original models: {orig_models}\n"
+            f"Original datasets: {orig_datasets}\n"
+            f"Reversed models: {rev_models}\n"
+            f"Reversed datasets: {rev_datasets}"
+        )
+
     out_rows = []
     for (model, dataset), g in frame.groupby(["model", "dataset"]):
         labels = list(specs[dataset].labels)

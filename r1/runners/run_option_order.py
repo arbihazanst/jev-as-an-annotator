@@ -29,7 +29,8 @@ if str(ROOT) not in sys.path:
 
 from dataset_registry import get_specs, question_for
 from evaluate_decision_models import (
-    EvalItem, append_jsonl, load_dataset, summarize_predictions
+    EvalItem, append_jsonl, load_dataset, summarize_predictions,
+    load_latest_records
 )
 from si_lab_decision_client import SiLabOllamaDecisionClient
 from openrouter_only.openrouter_common import (
@@ -47,8 +48,20 @@ def schema_for(dataset: str, variant: str):
     for name, spec in q.items():
         spec2 = dict(spec)
         criteria = spec2.get("criteria")
-        if variant == "reversed" and spec2.get("type") == "choice" and isinstance(criteria, dict):
-            spec2["criteria"] = dict(reversed(list(criteria.items())))
+
+        if spec2.get("type") == "choice" and isinstance(criteria, dict):
+            items = list(criteria.items())
+
+            if variant == "reversed":
+                items = list(reversed(items))
+
+            elif variant == "cyclic" and len(items) > 1:
+                # Deterministic one-position left rotation:
+                # [A, B, C, D] -> [B, C, D, A]
+                items = items[1:] + items[:1]
+
+            spec2["criteria"] = dict(items)
+
         out[name] = spec2
     return out
 
@@ -128,12 +141,44 @@ async def eval_openrouter(client, model, item, spec, variant, retries, retry_bas
                 "error": None,
             })
             return r
-        except Exception as exc:
+        except httpx.HTTPStatusError as exc:
             last = exc
+            status = exc.response.status_code
+
+            # Permanent client errors should fail immediately.
+            # Retry only transient HTTP failures.
+            if (
+                400 <= status < 500
+                and status not in {408, 409, 425, 429}
+            ):
+                break
+
             if attempt > retries:
                 break
-            await asyncio.sleep(retry_base * (2 ** (attempt - 1)) + random.random() * 0.25)
-    r = base_record(model, item, variant, (time.perf_counter()-started)*1000, retries+1)
+
+            await asyncio.sleep(
+                retry_base * (2 ** (attempt - 1))
+                + random.random() * 0.25
+            )
+
+        except Exception as exc:
+            last = exc
+
+            if attempt > retries:
+                break
+
+            await asyncio.sleep(
+                retry_base * (2 ** (attempt - 1))
+                + random.random() * 0.25
+            )
+
+    r = base_record(
+        model,
+        item,
+        variant,
+        (time.perf_counter()-started)*1000,
+        attempt,
+    )
     r.update({
         "status": "error", "predicted_label": None, "probabilities": None,
         "systemone_confidence": None, "transport": "openrouter_decisions",
@@ -181,14 +226,38 @@ async def main_async(args):
         json.dumps(quality, indent=2, ensure_ascii=False), encoding="utf-8"
     )
 
+    successful = set()
+
+    if args.resume and pred_path.exists():
+        latest = load_latest_records(pred_path)
+        successful = {
+            (model, dataset, rid)
+            for (model, dataset, rid), record in latest.items()
+            if model == args.model and record.get("status") == "ok"
+        }
+
+    pending_items = [
+        item
+        for item in items
+        if (args.model, item.dataset, item.record_id) not in successful
+    ]
+
+    print(
+        f"selected={len(items)} "
+        f"resumed={len(items) - len(pending_items)} "
+        f"pending={len(pending_items)}",
+        flush=True,
+    )
+
     queue = asyncio.Queue()
-    for item in items:
+    for item in pending_items:
         await queue.put(item)
     for _ in range(args.concurrency):
         await queue.put(None)
 
     write_lock = asyncio.Lock()
     counts = {"done": 0, "errors": 0}
+    total_pending = len(pending_items)
 
     if args.backend == "ollama":
         api_key = os.getenv("SI_LAB_API_KEY")
@@ -221,8 +290,12 @@ async def main_async(args):
                         append_jsonl(err_path, rec)
                     counts["done"] += 1
                     counts["errors"] += int(rec["status"] == "error")
-                    if counts["done"] % args.progress_every == 0 or counts["done"] == len(items):
-                        print(f"{counts['done']}/{len(items)} errors={counts['errors']}", flush=True)
+                    if counts["done"] % args.progress_every == 0 or counts["done"] == total_pending:
+                        print(
+                            f"{counts['done']}/{total_pending} "
+                            f"errors={counts['errors']}",
+                            flush=True,
+                        )
                 queue.task_done()
 
         await asyncio.gather(*(worker(i) for i in range(args.concurrency)))
@@ -268,7 +341,7 @@ def parse_args():
     p.add_argument("--backend", choices=["ollama", "openrouter"], required=True)
     p.add_argument("--model", required=True)
     p.add_argument("--datasets", nargs="+", required=True)
-    p.add_argument("--option-order", choices=["reversed"], default="reversed")
+    p.add_argument("--option-order", choices=["reversed", "cyclic"], default="reversed")
     p.add_argument("--samples-per-class", type=int, default=250)
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--concurrency", type=int, default=2)
@@ -276,6 +349,11 @@ def parse_args():
     p.add_argument("--retries", type=int, default=3)
     p.add_argument("--retry-base-seconds", type=float, default=1.0)
     p.add_argument("--progress-every", type=int, default=50)
+    p.add_argument(
+        "--resume",
+        action="store_true",
+        help="Skip successful model/dataset/ID records already in predictions.jsonl.",
+    )
     p.add_argument("--base-url", default="http://127.0.0.1:11435")
     p.add_argument("--ollama-base-url", default="http://127.0.0.1:11435")
     p.add_argument("--output", type=Path, required=True)

@@ -1,0 +1,9 @@
+model,dataset,target_coverage,n,accuracy,minimum_confidence
+openai/gpt-6-luna-decisions,sentiment_tr,1.0,750,0.6346666666666667,0.38
+openai/gpt-6-luna-decisions,sentiment_tr,0.9,675,0.6607407407407407,0.6900000000000001
+openai/gpt-6-luna-decisions,sentiment_tr,0.75,563,0.7246891651865008,0.91
+openai/gpt-6-luna-decisions,sentiment_tr,0.5,375,0.8026666666666666,0.99
+openai/gpt-6-luna-decisions,emotion_tr,1.0,1998,0.7472472472472472,0.21
+openai/gpt-6-luna-decisions,emotion_tr,0.9,1799,0.7848804891606448,0.52
+openai/gpt-6-luna-decisions,emotion_tr,0.75,1499,0.8398932621747832,0.71
+openai/gpt-6-luna-decisions,emotion_tr,0.5,999,0.9129129129129129,0.94

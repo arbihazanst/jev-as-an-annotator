@@ -1,0 +1,12 @@
+model,dataset,label,precision,recall,f1,support
+openai/gpt-6-luna-decisions,sentiment_tr,positive,0.7892857142857143,0.884,0.8339622641509434,250
+openai/gpt-6-luna-decisions,sentiment_tr,negative,0.5459057071960298,0.88,0.6738131699846861,250
+openai/gpt-6-luna-decisions,sentiment_tr,neutral,0.5522388059701493,0.148,0.2334384858044164,250
+openai/gpt-6-luna-decisions,emotion_tr,iğrenme,0.9418604651162791,0.648,0.7677725118483413,250
+openai/gpt-6-luna-decisions,emotion_tr,korku,0.7635135135135135,0.904,0.8278388278388278,250
+openai/gpt-6-luna-decisions,emotion_tr,minnet,0.9234972677595629,0.676,0.7806004618937644,250
+openai/gpt-6-luna-decisions,emotion_tr,pişmanlık,0.9411764705882353,0.768,0.8458149779735683,250
+openai/gpt-6-luna-decisions,emotion_tr,mutluluk,0.6544117647058824,0.712,0.6819923371647509,250
+openai/gpt-6-luna-decisions,emotion_tr,öfke,0.5510204081632653,0.7620967741935484,0.6395939086294417,248
+openai/gpt-6-luna-decisions,emotion_tr,şaşkınlık,0.669260700389105,0.688,0.6785009861932939,250
+openai/gpt-6-luna-decisions,emotion_tr,üzüntü,0.6088560885608856,0.66,0.6333973128598849,250

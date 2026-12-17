@@ -1,0 +1,61 @@
+{
+  "sentiment_tr": {
+    "dataset": "sentiment_tr",
+    "path": "/home/arbi/jev-as-an-annotator/data/turkiye_sentiments_data.csv",
+    "sha256": "16092aceef60bbfeae4d9f69a73eb7a55994b3175a3d24e3ec1112a92dca827f",
+    "rows": 12760,
+    "columns": [
+      "id",
+      "text",
+      "sentiment"
+    ],
+    "class_counts": {
+      "positive": 7634,
+      "negative": 2935,
+      "neutral": 2191
+    },
+    "missing_ids": 0,
+    "missing_texts": 0,
+    "missing_labels": 0,
+    "duplicate_id_rows": 0,
+    "duplicate_text_rows": 0,
+    "conflicting_duplicate_text_groups": 0,
+    "unexpected_labels": [],
+    "deduplicate_text": false,
+    "deduplication_removed_rows": 0,
+    "selected_rows": 750,
+    "samples_per_class": 250
+  },
+  "emotion_tr": {
+    "dataset": "emotion_tr",
+    "path": "/home/arbi/jev-as-an-annotator/data/turkiye_emotionals_data.csv",
+    "sha256": "f26ab6039735d99008a173b999a07fc42a42950a4a2d2c7cb6ecdbfb63071a6e",
+    "rows": 4403,
+    "columns": [
+      "id",
+      "text",
+      "label"
+    ],
+    "class_counts": {
+      "iğrenme": 551,
+      "korku": 551,
+      "minnet": 550,
+      "pişmanlık": 550,
+      "mutluluk": 550,
+      "öfke": 551,
+      "şaşkınlık": 550,
+      "üzüntü": 550
+    },
+    "missing_ids": 0,
+    "missing_texts": 0,
+    "missing_labels": 0,
+    "duplicate_id_rows": 0,
+    "duplicate_text_rows": 0,
+    "conflicting_duplicate_text_groups": 0,
+    "unexpected_labels": [],
+    "deduplicate_text": false,
+    "deduplication_removed_rows": 0,
+    "selected_rows": 2000,
+    "samples_per_class": 250
+  }
+}

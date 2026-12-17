@@ -17,7 +17,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
 RESULTS_DIR = ROOT_DIR / "results"
 DEFAULT_MODEL = os.getenv("OPENROUTER_DECISION_MODEL", "openai/gpt-6-luna-decisions")
-DECISIONS_API_URL = os.getenv("OPENROUTER_DECISIONS_URL", "https://openrouter.ai/api/alpha/decisions")
+DECISIONS_API_URL = os.getenv("OPENROUTER_DECISIONS_URL", "https://openrouter.ai/api/v1/decisions")
 
 
 def get_api_key(cli_key: str | None = None) -> str:
